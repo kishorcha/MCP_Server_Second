@@ -1,0 +1,49 @@
+2025-11-13T17:17:00.648+05:30  INFO 28068 --- [mcp-shopping-list] [main] c.s.m.McpShoppingListApplication         : Starting McpShoppingListApplication v0.0.1-SNAPSHOT using Java 17.0.13 with PID 28068 (C:\Users\ranje\Downloads\MCP_Server-main\MCP_Server-main\target\mcp-shopping-list-0.0.1-SNAPSHOT.jar started by ranje in C:\Users\ranje\Downloads\MCP_Server-main\MCP_Server-main\target)
+2025-11-13T17:17:00.655+05:30  INFO 28068 --- [mcp-shopping-list] [main] c.s.m.McpShoppingListApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-11-13T17:17:03.306+05:30  INFO 28068 --- [mcp-shopping-list] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 9018 (http)
+2025-11-13T17:17:03.339+05:30  INFO 28068 --- [mcp-shopping-list] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-13T17:17:03.340+05:30  INFO 28068 --- [mcp-shopping-list] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-11-13T17:17:03.429+05:30  INFO 28068 --- [mcp-shopping-list] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-13T17:17:03.430+05:30  INFO 28068 --- [mcp-shopping-list] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2616 ms
+2025-11-13T17:17:05.046+05:30  INFO 28068 --- [mcp-shopping-list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-11-13T17:17:05.049+05:30  INFO 28068 --- [mcp-shopping-list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 4
+2025-11-13T17:17:05.049+05:30  INFO 28068 --- [mcp-shopping-list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-11-13T17:17:05.054+05:30  INFO 28068 --- [mcp-shopping-list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-11-13T17:17:05.056+05:30  INFO 28068 --- [mcp-shopping-list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-11-13T17:17:05.209+05:30  WARN 28068 --- [mcp-shopping-list] [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-11-13T17:17:05.284+05:30  INFO 28068 --- [mcp-shopping-list] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-11-13T17:17:05.324+05:30 ERROR 28068 --- [mcp-shopping-list] [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 9018 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 9018 or configure this application to listen on another port.
+
+2025-11-13T17:17:16.828+05:30  INFO 18972 --- [mcp-shopping-list] [main] c.s.m.McpShoppingListApplication         : Starting McpShoppingListApplication v0.0.1-SNAPSHOT using Java 17.0.13 with PID 18972 (C:\Users\ranje\Downloads\MCP_Server-main\MCP_Server-main\target\mcp-shopping-list-0.0.1-SNAPSHOT.jar started by ranje in C:\Users\ranje\Downloads\MCP_Server-main\MCP_Server-main\target)
+2025-11-13T17:17:16.838+05:30  INFO 18972 --- [mcp-shopping-list] [main] c.s.m.McpShoppingListApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-11-13T17:17:19.258+05:30  INFO 18972 --- [mcp-shopping-list] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 9018 (http)
+2025-11-13T17:17:19.284+05:30  INFO 18972 --- [mcp-shopping-list] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-13T17:17:19.285+05:30  INFO 18972 --- [mcp-shopping-list] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-11-13T17:17:19.362+05:30  INFO 18972 --- [mcp-shopping-list] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-13T17:17:19.363+05:30  INFO 18972 --- [mcp-shopping-list] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2382 ms
+2025-11-13T17:17:20.789+05:30  INFO 18972 --- [mcp-shopping-list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-11-13T17:17:20.795+05:30  INFO 18972 --- [mcp-shopping-list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 4
+2025-11-13T17:17:20.796+05:30  INFO 18972 --- [mcp-shopping-list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-11-13T17:17:20.798+05:30  INFO 18972 --- [mcp-shopping-list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-11-13T17:17:20.800+05:30  INFO 18972 --- [mcp-shopping-list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-11-13T17:17:21.043+05:30  INFO 18972 --- [mcp-shopping-list] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 9018 (http) with context path '/'
+2025-11-13T17:17:21.087+05:30  INFO 18972 --- [mcp-shopping-list] [main] c.s.m.McpShoppingListApplication         : Started McpShoppingListApplication in 5.55 seconds (process running for 6.65)
+2025-11-13T17:17:41.977+05:30  INFO 18972 --- [mcp-shopping-list] [http-nio-9018-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-13T17:17:41.978+05:30  INFO 18972 --- [mcp-shopping-list] [http-nio-9018-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-13T17:17:41.981+05:30  INFO 18972 --- [mcp-shopping-list] [http-nio-9018-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-11-13T17:18:42.806+05:30  INFO 18972 --- [mcp-shopping-list] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-13T17:18:43.277+05:30  INFO 18972 --- [mcp-shopping-list] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
