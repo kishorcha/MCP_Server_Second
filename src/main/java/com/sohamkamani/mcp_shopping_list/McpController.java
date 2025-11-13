@@ -117,6 +117,6 @@ public class McpController {
 
     @GetMapping
     public ResponseEntity<String> testMcp() {
-        return ResponseEntity.ok("MCP endpoint is live");
+        return ResponseEntity.ok("MCP endpoint is live now..Working fine");
     }
 }
